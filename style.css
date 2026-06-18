@@ -1,0 +1,347 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000;
+    font-family: Arial, sans-serif;
+}
+
+.tarjeta {
+    width: 800px;
+    height: 500px;
+    background-color: rgb(236, 7, 7);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    display: flex;
+    overflow: hidden;
+}
+
+.izquierda {
+    flex: 1;
+    position: relative;
+}
+
+.derecha {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+h1 {
+    overflow: hidden;
+    white-space: nowrap;
+    width: 0;
+
+    font-size: 42px;
+    font-weight: bold;
+    color: #000000;
+
+    text-shadow:
+        0 0 5px rgb(255, 255, 255),
+        0 0 10px rgba(255,20,147,0.3);
+
+    animation:
+        escribir 2s steps(14) forwards;
+}
+
+p {
+    opacity: 0;
+    animation: aparecerMensaje 1s ease forwards;
+    animation-delay: 4s;
+}
+
+@keyframes aparecerTitulo {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes aparecerMensaje {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.arbol {
+    position: absolute;
+    left: 0px;
+    top: 150px;
+    transform: scale(1.3);
+    width: 310px;
+    height: 310px;
+}
+
+.arbol svg {
+    width: 100%;
+    height: 100%;
+}
+
+.flor {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+}
+
+.flor1 {
+    left: 175px;
+    top: 30px;
+    z-index: 1000;
+}
+
+.petalo {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background: rgb(255, 255, 255);
+    border-radius: 50%;
+    box-shadow: 0 0 5px rgba(255, 105, 180, 0.5);
+}
+
+.p1 {
+    top: 0;
+    left: 12px;
+}
+
+.p2 {
+    top: 12px;
+    left: 0;
+}
+
+.p3 {
+    top: 12px;
+    left: 24px;
+}
+
+.p4 {
+    top: 24px;
+    left: 12px;
+}
+
+.p5 {
+    top: 3px;
+    left: 3px;
+}
+
+.p6 {
+    top: 3px;
+    left: 21px;
+}
+
+.p7 {
+    top: 21px;
+    left: 3px;
+}
+
+.p8 {
+    top: 21px;
+    left: 21px;
+}
+
+.centro {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: gold;
+    border-radius: 50%;
+
+    top: 14px;
+    left: 14px;
+
+    animation: brillo 2s ease-in-out infinite;
+}
+
+.flor2 {
+    left: 40px;
+    top: -10px;
+    z-index: 1000;
+}
+
+.flor3 {
+    left: 140px;
+    top: 45px;
+    z-index: 1000;
+}
+
+.flor4 {
+    left: 224px;
+    top: 111px;
+    z-index: 1000;
+}
+
+.flor5 {
+    left: 120px;
+    top: 153px;
+    z-index: 1000;
+}
+
+.flor6 {
+    left: 80px;
+    top: 100px;
+    z-index: 1000;
+}
+
+.flor7 {
+    left: 30px;
+    top: 30px;
+    z-index: 1000;
+}
+
+.flor8 {
+    left: 77px;
+    top: 0px;
+    z-index: 1000;
+}
+
+.flor {
+    opacity: 0;
+    transform: scale(0);
+    animation:
+
+        florecer 0.8s ease forwards,
+        flotar 1s ease-in-out infinite;
+}
+
+@keyframes florecer {
+    0% {
+        opacity: 0;
+        transform: scale(0);
+    }
+
+    70% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.flor1 {
+    animation-delay: 0s;
+}
+
+.flor2 {
+    animation-delay: 0.5s;
+}
+
+.flor3 {
+    animation-delay: 1s;
+}
+
+.flor4 {
+    animation-delay: 1.5s;
+}
+
+.flor5 {
+    animation-delay: 2s;
+}
+
+.flor6 {
+    animation-delay: 2.5s;
+}
+
+.flor7 {
+    animation-delay: 3s;
+}
+
+.flor8 {
+    animation-delay: 3.5s;
+}
+
+@keyframes flotar {
+    0% {
+        margin-top: 0px;
+    }
+
+    2% {
+        margin-top: -2px;
+    }
+
+    5% {
+        margin-top: 0px;
+    }
+}
+
+@keyframes brillo {
+    0% {
+        box-shadow: 0 0 5px rgb(101, 1, 158);
+    }
+
+    50% {
+        box-shadow: 0 0 15px rgb(101, 1, 158);
+    }
+
+    100% {
+        box-shadow: 0 0 5px rgb(101, 1, 158);
+    }
+}
+
+@keyframes escribir {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+#startScreen {
+    position: fixed;
+    inset: 0;
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 99999;
+}
+
+#lluvia-flores {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 9999;
+}
+
+.flor-cayendo {
+    position: absolute;
+    top: -50px;
+    font-size: 24px;
+    animation: caer linear forwards;
+    opacity: 0.9;
+}
+
+@keyframes caer {
+    0% {
+        transform: translateY(-50px) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
